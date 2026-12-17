@@ -1,0 +1,23 @@
+msgid ""
+msgstr "Project-Id-Version: Limit Image Upload Dimensions 0.1.0\nLanguage: es_ES\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Enter a whole number between 0 and 100000. The previous setting has been kept."
+msgstr "Introduce un entero entre 0 y 100000. Se ha conservado el ajuste anterior."
+
+msgid "Limit Image Upload Dimensions"
+msgstr "Limitar las dimensiones de imágenes"
+
+msgid "Maximum height (pixels)"
+msgstr "Altura máxima (píxeles)"
+
+msgid "Maximum width (pixels)"
+msgstr "Anchura máxima (píxeles)"
+
+msgid "The image exceeds the maximum height of %d pixels."
+msgstr "La imagen supera la altura máxima de %d píxeles."
+
+msgid "The image exceeds the maximum width of %d pixels."
+msgstr "La imagen supera la anchura máxima de %d píxeles."
+
+msgid "Zero means unlimited. Existing files are not changed."
+msgstr "El cero significa sin límite. No se modifican los archivos existentes."

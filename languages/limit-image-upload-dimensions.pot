@@ -1,0 +1,23 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Enter a whole number between 0 and 100000. The previous setting has been kept."
+msgstr ""
+
+msgid "Limit Image Upload Dimensions"
+msgstr ""
+
+msgid "Maximum height (pixels)"
+msgstr ""
+
+msgid "Maximum width (pixels)"
+msgstr ""
+
+msgid "The image exceeds the maximum height of %d pixels."
+msgstr ""
+
+msgid "The image exceeds the maximum width of %d pixels."
+msgstr ""
+
+msgid "Zero means unlimited. Existing files are not changed."
+msgstr ""
